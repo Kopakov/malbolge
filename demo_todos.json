@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "description": "Learn Malbolge programming",
+    "completed": false,
+    "created_at": "2025-09-27T20:36:14.586728"
+  },
+  {
+    "id": 2,
+    "description": "Write Hello World in Malbolge",
+    "completed": true,
+    "created_at": "2025-09-27T20:36:14.587047",
+    "completed_at": "2025-09-27T20:36:14.587504"
+  },
+  {
+    "id": 3,
+    "description": "Create a todo app in Malbolge",
+    "completed": false,
+    "created_at": "2025-09-27T20:36:14.587153"
+  },
+  {
+    "id": 5,
+    "description": "Master self-modifying code",
+    "completed": false,
+    "created_at": "2025-09-27T20:36:14.587418"
+  }
+]

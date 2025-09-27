@@ -1,0 +1,9 @@
+# Requirements for the Malbolge Todo App project
+# This is for the Python interpreter and demonstration code
+
+# No external dependencies required for basic functionality
+# The Python standard library provides everything needed
+
+# Optional: For enhanced functionality
+# colorama>=0.4.4  # For colored terminal output
+# rich>=10.0.0     # For rich text formatting
